@@ -1,6 +1,6 @@
 {
-  "aggiornato": "2026-11-29T23:53:59.391972+00:00",
-  "conteggio": 78,
+  "aggiornato": "2026-11-30T06:10:25.604921+00:00",
+  "conteggio": 79,
   "elementi": [
     {
       "tipo": "uscita",
@@ -271,6 +271,16 @@
       "cover": "https://www.sergiobonelli.it/wp-content/uploads/2026/11/DD-Storia-di-Nessuno-Limited-02.jpg",
       "link": "https://www.sergiobonelli.it/prodotto/dylan-dog-storia-di-nessuno-seconda-edizione-limitata-numerata/",
       "fonte": "Bonelli"
+    },
+    {
+      "tipo": "news",
+      "editore": "Fumettologica",
+      "serie": "",
+      "titolo": "Bonelli: i fumetti in uscita questa settimana (30 novembre-6 dicembre 2026)",
+      "data": "2026-11-30",
+      "cover": "https://fumettologica.it/wp-content/uploads/2026/11/dylan-dog-storia-di-nessuno-seconda-edizione-limitata-numerata.webp",
+      "link": "https://fumettologica.it/2026/11/fumetti-bonelli-30-novembre-6-dicembre-2026/",
+      "fonte": "Fumettologica"
     },
     {
       "tipo": "uscita",
