@@ -1,7 +1,27 @@
 {
-  "aggiornato": "2026-11-30T06:10:25.604921+00:00",
-  "conteggio": 79,
+  "aggiornato": "2026-12-01T01:12:17.945286+00:00",
+  "conteggio": 81,
   "elementi": [
+    {
+      "tipo": "uscita",
+      "editore": "Bonelli",
+      "serie": "",
+      "titolo": "Leo Pulp",
+      "data": "2027-01-15",
+      "cover": "https://www.sergiobonelli.it/wp-content/uploads/2026/11/leopulp0.jpg",
+      "link": "https://www.sergiobonelli.it/prodotto/leo-pulp-2/",
+      "fonte": "Bonelli"
+    },
+    {
+      "tipo": "uscita",
+      "editore": "Bonelli",
+      "serie": "Dylan Dog",
+      "titolo": "Irreversibile",
+      "data": "2026-12-30",
+      "cover": "https://www.sergiobonelli.it/wp-content/uploads/2026/11/19_Dylan-Dog-484_cover.jpg",
+      "link": "https://www.sergiobonelli.it/prodotto/irreversibile/",
+      "fonte": "Bonelli"
+    },
     {
       "tipo": "uscita",
       "editore": "Bonelli",
@@ -283,6 +303,16 @@
       "fonte": "Fumettologica"
     },
     {
+      "tipo": "news",
+      "editore": "Sergio Bonelli Editore",
+      "serie": "",
+      "titolo": "Le Strisce di Tex 269",
+      "data": "2026-11-30",
+      "cover": "https://www.sergiobonelli.it/wp-content/uploads/2026/11/Tex-Strisce-269_serieXXXII_osages_09_cover.jpg",
+      "link": "https://www.sergiobonelli.it/le-strisce-di-tex-269/",
+      "fonte": "Sergio Bonelli Editore"
+    },
+    {
       "tipo": "uscita",
       "editore": "Bonelli",
       "serie": "",
@@ -340,6 +370,16 @@
       "data": "2026-11-27",
       "cover": "https://www.sergiobonelli.it/wp-content/uploads/2025/10/1675779082911-776x1024.jpg",
       "link": "https://www.sergiobonelli.it/gli-incontri-tra-gli-eroi-bonelli-prima-parte/",
+      "fonte": "Sergio Bonelli Editore"
+    },
+    {
+      "tipo": "news",
+      "editore": "Sergio Bonelli Editore",
+      "serie": "Dylan Dog",
+      "titolo": "Dylan Dog 40 Anni di Paura 11",
+      "data": "2026-11-27",
+      "cover": "",
+      "link": "https://www.sergiobonelli.it/dylan-dog-40-anni-di-paura-11/",
       "fonte": "Sergio Bonelli Editore"
     },
     {
@@ -658,26 +698,6 @@
     {
       "tipo": "uscita",
       "editore": "Bonelli",
-      "serie": "",
-      "titolo": "Speciale Tex Willer 13 – Variant",
-      "data": "2026-10-28",
-      "cover": "https://www.sergiobonelli.it/wp-content/uploads/2026/10/Speciale-Tex-Willer_variant2026.jpg",
-      "link": "https://www.sergiobonelli.it/prodotto/speciale-tex-willer-13-variant/",
-      "fonte": "Bonelli"
-    },
-    {
-      "tipo": "uscita",
-      "editore": "Bonelli",
-      "serie": "",
-      "titolo": "Tex 793 – Variant",
-      "data": "2026-10-28",
-      "cover": "https://www.sergiobonelli.it/wp-content/uploads/2026/10/Tex-793_variant.jpg",
-      "link": "https://www.sergiobonelli.it/prodotto/tex-793-variant/",
-      "fonte": "Bonelli"
-    },
-    {
-      "tipo": "uscita",
-      "editore": "Bonelli",
       "serie": "Dylan Dog",
       "titolo": "Dylan Dog 482bis – Variant",
       "data": "2026-10-28",
@@ -797,6 +817,18 @@
     }
   ],
   "collezione": [
+    {
+      "id": "223844",
+      "tipo": "collezione",
+      "editore": "Bonelli",
+      "serie": "Dylan Dog",
+      "collana": "Altre edizioni",
+      "numero": null,
+      "titolo": "Irreversibile",
+      "data": "2026-12-30",
+      "cover": "https://www.sergiobonelli.it/wp-content/uploads/2026/11/19_Dylan-Dog-484_cover.jpg",
+      "link": "https://www.sergiobonelli.it/prodotto/irreversibile/"
+    },
     {
       "id": "222157",
       "tipo": "collezione",
