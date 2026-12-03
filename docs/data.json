@@ -1,6 +1,6 @@
 {
-  "aggiornato": "2026-12-02T01:23:06.135137+00:00",
-  "conteggio": 79,
+  "aggiornato": "2026-12-03T06:24:24.330569+00:00",
+  "conteggio": 81,
   "elementi": [
     {
       "tipo": "uscita",
@@ -263,6 +263,36 @@
       "fonte": "Bonelli"
     },
     {
+      "tipo": "news",
+      "editore": "Sergio Bonelli Editore",
+      "serie": "Dylan Dog",
+      "titolo": "Ultimi giorni per il Dylan Dog Horror Show",
+      "data": "2026-12-02",
+      "cover": "",
+      "link": "https://www.sergiobonelli.it/ultimi-giorni-per-il-dylan-dog-horror-show/",
+      "fonte": "Sergio Bonelli Editore"
+    },
+    {
+      "tipo": "news",
+      "editore": "Sergio Bonelli Editore",
+      "serie": "",
+      "titolo": "Le Strisce di Zagor 93",
+      "data": "2026-12-02",
+      "cover": "https://www.sergiobonelli.it/wp-content/uploads/2026/12/Le-Strisce-di-Zagor_Lampo04_41.jpg",
+      "link": "https://www.sergiobonelli.it/le-strisce-di-zagor-93/",
+      "fonte": "Sergio Bonelli Editore"
+    },
+    {
+      "tipo": "news",
+      "editore": "Sergio Bonelli Editore",
+      "serie": "",
+      "titolo": "Auguri dylaniati, Sergio",
+      "data": "2026-12-02",
+      "cover": "https://www.sergiobonelli.it/wp-content/uploads/2025/11/linea-300x4.jpg",
+      "link": "https://www.sergiobonelli.it/auguri-dylaniati-sergio/",
+      "fonte": "Sergio Bonelli Editore"
+    },
+    {
       "tipo": "uscita",
       "editore": "Bonelli",
       "serie": "",
@@ -391,16 +421,6 @@
       "cover": "https://www.sergiobonelli.it/wp-content/uploads/2026/11/20_Enciclopedia-della-Paura-2026_cover.jpg",
       "link": "https://www.sergiobonelli.it/prodotto/lenciclopedia-della-paura-2026/",
       "fonte": "Bonelli"
-    },
-    {
-      "tipo": "news",
-      "editore": "Sergio Bonelli Editore",
-      "serie": "",
-      "titolo": "Le Strisce di Zagor 92",
-      "data": "2026-11-25",
-      "cover": "https://www.sergiobonelli.it/wp-content/uploads/2026/11/Le-Strisce-di-Zagor_Lampo04_39.jpg",
-      "link": "https://www.sergiobonelli.it/le-strisce-di-zagor-92/",
-      "fonte": "Sergio Bonelli Editore"
     },
     {
       "tipo": "uscita",
