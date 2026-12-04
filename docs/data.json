@@ -1,6 +1,6 @@
 {
-  "aggiornato": "2026-12-03T06:24:24.330569+00:00",
-  "conteggio": 81,
+  "aggiornato": "2026-12-04T07:42:28.169214+00:00",
+  "conteggio": 83,
   "elementi": [
     {
       "tipo": "uscita",
@@ -50,6 +50,16 @@
       "data": "2026-12-19",
       "cover": "https://www.sergiobonelli.it/wp-content/uploads/2026/11/16_Tex-Willer-98_cover.jpg",
       "link": "https://www.sergiobonelli.it/prodotto/sul-fronte-nemico/",
+      "fonte": "Bonelli"
+    },
+    {
+      "tipo": "uscita",
+      "editore": "Bonelli",
+      "serie": "",
+      "titolo": "Moby Dick e altre storie",
+      "data": "2026-12-18",
+      "cover": "https://www.sergiobonelli.it/wp-content/uploads/2026/11/mobydick0.jpg",
+      "link": "https://www.sergiobonelli.it/prodotto/moby-dick-e-altre-storie/",
       "fonte": "Bonelli"
     },
     {
@@ -120,16 +130,6 @@
       "data": "2026-12-12",
       "cover": "https://www.sergiobonelli.it/wp-content/uploads/2026/11/11_I-Mondi-di-Zagor-04_cover.jpg",
       "link": "https://www.sergiobonelli.it/prodotto/la-maschera-della-vendetta/",
-      "fonte": "Bonelli"
-    },
-    {
-      "tipo": "uscita",
-      "editore": "Bonelli",
-      "serie": "",
-      "titolo": "Moby Dick e altre storie",
-      "data": "2026-12-11",
-      "cover": "https://www.sergiobonelli.it/wp-content/uploads/2026/11/mobydick0.jpg",
-      "link": "https://www.sergiobonelli.it/prodotto/moby-dick-e-altre-storie/",
       "fonte": "Bonelli"
     },
     {
@@ -241,6 +241,46 @@
       "cover": "https://www.sergiobonelli.it/wp-content/uploads/2026/11/20_Dampyr-231_cover.jpg",
       "link": "https://www.sergiobonelli.it/prodotto/il-club-degli-hashishin/",
       "fonte": "Bonelli"
+    },
+    {
+      "tipo": "news",
+      "editore": "Sergio Bonelli Editore",
+      "serie": "",
+      "titolo": "Preview #134",
+      "data": "2026-12-03",
+      "cover": "",
+      "link": "https://www.sergiobonelli.it/preview-134/",
+      "fonte": "Sergio Bonelli Editore"
+    },
+    {
+      "tipo": "news",
+      "editore": "Sergio Bonelli Editore",
+      "serie": "",
+      "titolo": "Un’orda al Bonelli Store!",
+      "data": "2026-12-03",
+      "cover": "https://www.youtube.com/embed/s_PTFj6POu0",
+      "link": "https://www.sergiobonelli.it/unorda-al-bonelli-store/",
+      "fonte": "Sergio Bonelli Editore"
+    },
+    {
+      "tipo": "news",
+      "editore": "Sergio Bonelli Editore",
+      "serie": "",
+      "titolo": "Gli incontri tra gli Eroi Bonelli – Seconda parte",
+      "data": "2026-12-03",
+      "cover": "https://www.sergiobonelli.it/wp-content/uploads/2025/10/1647964053910-776x1024.jpg",
+      "link": "https://www.sergiobonelli.it/gli-incontri-tra-gli-eroi-bonelli-seconda-parte/",
+      "fonte": "Sergio Bonelli Editore"
+    },
+    {
+      "tipo": "news",
+      "editore": "Sergio Bonelli Editore",
+      "serie": "Dylan Dog",
+      "titolo": "Dylan Dog 40 anni di paura 12",
+      "data": "2026-12-03",
+      "cover": "",
+      "link": "https://www.sergiobonelli.it/dylan-dog-40-anni-di-paura-12/",
+      "fonte": "Sergio Bonelli Editore"
     },
     {
       "tipo": "uscita",
@@ -381,26 +421,6 @@
       "cover": "https://www.lospaziobianco.it/wp-content/uploads/2026/11/Milano_Peverelli_montagna_spazio_audace_home.jpg",
       "link": "https://www.lospaziobianco.it/luca-peverelli-e-chiara-milano-a-lo-spazio-audace-di-lucca-comics-2026/",
       "fonte": "Lo Spazio Bianco"
-    },
-    {
-      "tipo": "news",
-      "editore": "Sergio Bonelli Editore",
-      "serie": "",
-      "titolo": "Gli incontri tra gli eroi Bonelli – Prima parte",
-      "data": "2026-11-27",
-      "cover": "https://www.sergiobonelli.it/wp-content/uploads/2025/10/1675779082911-776x1024.jpg",
-      "link": "https://www.sergiobonelli.it/gli-incontri-tra-gli-eroi-bonelli-prima-parte/",
-      "fonte": "Sergio Bonelli Editore"
-    },
-    {
-      "tipo": "news",
-      "editore": "Sergio Bonelli Editore",
-      "serie": "Dylan Dog",
-      "titolo": "Dylan Dog 40 Anni di Paura 11",
-      "data": "2026-11-27",
-      "cover": "",
-      "link": "https://www.sergiobonelli.it/dylan-dog-40-anni-di-paura-11/",
-      "fonte": "Sergio Bonelli Editore"
     },
     {
       "tipo": "uscita",
