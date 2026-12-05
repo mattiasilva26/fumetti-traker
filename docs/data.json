@@ -1,6 +1,6 @@
 {
-  "aggiornato": "2026-12-04T20:30:42.048401+00:00",
-  "conteggio": 85,
+  "aggiornato": "2026-12-05T06:09:02.551787+00:00",
+  "conteggio": 86,
   "elementi": [
     {
       "tipo": "uscita",
@@ -231,6 +231,16 @@
       "cover": "https://www.sergiobonelli.it/wp-content/uploads/2026/11/06_Speciale-Tex-Willer-13cover.jpg",
       "link": "https://www.sergiobonelli.it/prodotto/i-ciboleros/",
       "fonte": "Bonelli"
+    },
+    {
+      "tipo": "news",
+      "editore": "Fumettologica",
+      "serie": "",
+      "titolo": "I nuovi fumetti Bonelli per febbraio 2027",
+      "data": "2026-12-05",
+      "cover": "https://fumettologica.it/wp-content/uploads/2026/12/bonelli-fumetti-febbraio-2027-670x377.webp",
+      "link": "https://fumettologica.it/2026/12/sergio-bonelli-editore-fumetti-febbraio-2027/",
+      "fonte": "Fumettologica"
     },
     {
       "tipo": "uscita",
