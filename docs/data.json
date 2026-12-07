@@ -1,6 +1,6 @@
 {
-  "aggiornato": "2026-12-07T00:06:45.133303+00:00",
-  "conteggio": 85,
+  "aggiornato": "2026-12-07T06:13:36.407516+00:00",
+  "conteggio": 86,
   "elementi": [
     {
       "tipo": "uscita",
@@ -211,6 +211,16 @@
       "cover": "https://www.sergiobonelli.it/wp-content/uploads/2026/11/08_Dragonero-163_cover.jpg",
       "link": "https://www.sergiobonelli.it/prodotto/racconti-oscuri/",
       "fonte": "Bonelli"
+    },
+    {
+      "tipo": "news",
+      "editore": "Fumettologica",
+      "serie": "",
+      "titolo": "Bonelli: i fumetti in uscita questa settimana (7-13 dicembre 2026)",
+      "data": "2026-12-07",
+      "cover": "https://fumettologica.it/wp-content/uploads/2026/12/racconti-oscuri.webp",
+      "link": "https://fumettologica.it/2026/12/fumetti-bonelli-7-13-dicembre-2026/",
+      "fonte": "Fumettologica"
     },
     {
       "tipo": "uscita",
