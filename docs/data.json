@@ -1,6 +1,6 @@
 {
-  "aggiornato": "2026-12-08T01:34:20.387433+00:00",
-  "conteggio": 85,
+  "aggiornato": "2026-12-08T18:02:38.696068+00:00",
+  "conteggio": 84,
   "elementi": [
     {
       "tipo": "uscita",
@@ -213,6 +213,36 @@
       "fonte": "Bonelli"
     },
     {
+      "tipo": "uscita",
+      "editore": "Bugs Comics",
+      "serie": "Toni Bellasalma",
+      "titolo": "Toni Bellasalma 1 Sfida con la morte e stampa Tohorror",
+      "data": "2026-12-08",
+      "cover": "https://www.bugscomics.com/wp-content/uploads/2026/12/toni-tohorror-pack-1.jpg",
+      "link": "https://www.bugscomics.com/prodotto/toni-bellasalma-1-sfida-con-la-morte-stampa-tohorror/",
+      "fonte": "Bugs Comics"
+    },
+    {
+      "tipo": "uscita",
+      "editore": "Bugs Comics",
+      "serie": "Toni Bellasalma",
+      "titolo": "Toni Bellasalma 1 Sfida con la morte (Volume Cartonato)",
+      "data": "2026-12-08",
+      "cover": "https://www.bugscomics.com/wp-content/uploads/2026/12/Toni-Regular-scaled.jpg",
+      "link": "https://www.bugscomics.com/prodotto/toni-bellasalma-1-sfida-con-la-morte-cartonato/",
+      "fonte": "Bugs Comics"
+    },
+    {
+      "tipo": "uscita",
+      "editore": "Bugs Comics",
+      "serie": "",
+      "titolo": "Finnegan Pack",
+      "data": "2026-12-08",
+      "cover": "https://www.bugscomics.com/wp-content/uploads/2026/12/finnegan-pack-1.jpg",
+      "link": "https://www.bugscomics.com/prodotto/finnegan-pack/",
+      "fonte": "Bugs Comics"
+    },
+    {
       "tipo": "news",
       "editore": "Fumettologica",
       "serie": "",
@@ -241,16 +271,6 @@
       "cover": "https://www.sergiobonelli.it/wp-content/uploads/2026/11/06_Speciale-Tex-Willer-13cover.jpg",
       "link": "https://www.sergiobonelli.it/prodotto/i-ciboleros/",
       "fonte": "Bonelli"
-    },
-    {
-      "tipo": "news",
-      "editore": "Fumettologica",
-      "serie": "",
-      "titolo": "I nuovi fumetti Bonelli per febbraio 2027",
-      "data": "2026-12-05",
-      "cover": "https://fumettologica.it/wp-content/uploads/2026/12/bonelli-fumetti-febbraio-2027-670x377.webp",
-      "link": "https://fumettologica.it/2026/12/sergio-bonelli-editore-fumetti-febbraio-2027/",
-      "fonte": "Fumettologica"
     },
     {
       "tipo": "uscita",
@@ -691,7 +711,7 @@
       "serie": "",
       "titolo": "Samuel Stern 74 – Il canto di Natale",
       "data": "2026-11-02",
-      "cover": "https://www.bugscomics.com/wp-content/uploads/2024/11/SS-IL-CANTO-DI-NATALE-covertit.jpg",
+      "cover": "https://www.bugscomics.com/wp-content/uploads/2026/11/SAMUEL-S-074-IL-CANTO-DI-NATALE-Cover.jpg",
       "link": "https://www.bugscomics.com/prodotto/samuel-stern-74-il-canto-di-natale/",
       "fonte": "Bugs Comics"
     },
@@ -813,36 +833,6 @@
       "data": "2026-10-28",
       "cover": "https://www.bugscomics.com/wp-content/uploads/2026/10/Insonne-I-delitti-di-una-bimba-mai-nata-Cover-variant.jpg",
       "link": "https://www.bugscomics.com/prodotto/linsonne-delitti-bambina-mai-nata-variant/",
-      "fonte": "Bugs Comics"
-    },
-    {
-      "tipo": "uscita",
-      "editore": "Bugs Comics",
-      "serie": "Toni Bellasalma",
-      "titolo": "Bellasalma – Teoria delle cover stocastiche (Variant)",
-      "data": "2026-10-28",
-      "cover": "https://www.bugscomics.com/wp-content/uploads/2026/10/TONI-BELLASALMA-Teoria-delle-cover-VARIANT.jpg",
-      "link": "https://www.bugscomics.com/prodotto/bellasalma-teoria-delle-cover-stocastiche-variant/",
-      "fonte": "Bugs Comics"
-    },
-    {
-      "tipo": "uscita",
-      "editore": "Bugs Comics",
-      "serie": "",
-      "titolo": "Allan Zero II – Il mattatoio",
-      "data": "2026-10-28",
-      "cover": "https://www.bugscomics.com/wp-content/uploads/2026/10/Allan-Zero-II-Cover.jpg",
-      "link": "https://www.bugscomics.com/prodotto/allan-zero-ii-il-mattatoio/",
-      "fonte": "Bugs Comics"
-    },
-    {
-      "tipo": "uscita",
-      "editore": "Bugs Comics",
-      "serie": "",
-      "titolo": "Trilogia della Luna Assenzio",
-      "data": "2026-10-28",
-      "cover": "https://www.bugscomics.com/wp-content/uploads/2026/10/2026-SS-LA-LUNA-ASSENZIO-plancia-cover-Vol-III-risguardi-RED-64pp-195x266-copia.jpg",
-      "link": "https://www.bugscomics.com/prodotto/trilogia-della-luna-assenzio/",
       "fonte": "Bugs Comics"
     },
     {
@@ -20272,6 +20262,30 @@
       "data": "1995-08-01",
       "cover": "https://www.sergiobonelli.it/wp-content/uploads/2025/10/26960e0ab04cd303f9c44997c6fe5b8f.jpg",
       "link": "https://www.sergiobonelli.it/prodotto/armageddon-2/"
+    },
+    {
+      "id": "96154",
+      "tipo": "collezione",
+      "editore": "Bugs Comics",
+      "serie": "Toni Bellasalma",
+      "collana": "Toni Bellasalma",
+      "numero": null,
+      "titolo": "Toni Bellasalma 1 Sfida con la morte e stampa Tohorror",
+      "data": "2026-12-08",
+      "cover": "https://www.bugscomics.com/wp-content/uploads/2026/12/toni-tohorror-pack-1.jpg",
+      "link": "https://www.bugscomics.com/prodotto/toni-bellasalma-1-sfida-con-la-morte-stampa-tohorror/"
+    },
+    {
+      "id": "96144",
+      "tipo": "collezione",
+      "editore": "Bugs Comics",
+      "serie": "Toni Bellasalma",
+      "collana": "Toni Bellasalma",
+      "numero": null,
+      "titolo": "Toni Bellasalma 1 Sfida con la morte (Volume Cartonato)",
+      "data": "2026-12-08",
+      "cover": "https://www.bugscomics.com/wp-content/uploads/2026/12/Toni-Regular-scaled.jpg",
+      "link": "https://www.bugscomics.com/prodotto/toni-bellasalma-1-sfida-con-la-morte-cartonato/"
     },
     {
       "id": "96076",
