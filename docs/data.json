@@ -1,12 +1,12 @@
 {
-  "aggiornato": "2026-12-14T03:36:40.690530+00:00",
-  "conteggio": 83,
+  "aggiornato": "2026-12-15T00:34:05.132891+00:00",
+  "conteggio": 82,
   "elementi": [
     {
       "tipo": "uscita",
       "editore": "Bonelli",
       "serie": "",
-      "titolo": "Leo Pulp",
+      "titolo": "Leo Pulp. Black & White",
       "data": "2027-01-15",
       "cover": "https://www.sergiobonelli.it/wp-content/uploads/2026/11/leopulp0.jpg",
       "link": "https://www.sergiobonelli.it/prodotto/leo-pulp-2/",
@@ -106,20 +106,20 @@
       "tipo": "uscita",
       "editore": "Bonelli",
       "serie": "",
-      "titolo": "Il giudizio di Dio",
-      "data": "2026-12-23",
-      "cover": "https://www.sergiobonelli.it/wp-content/uploads/2026/11/17_Ken-Parker-21_cover.jpg",
-      "link": "https://www.sergiobonelli.it/prodotto/il-giudizio-di-dio/",
+      "titolo": "Il rifugio sulla montagna",
+      "data": "2026-12-24",
+      "cover": "https://www.sergiobonelli.it/wp-content/uploads/2026/12/18_Tex-Classic-256_cover.jpg",
+      "link": "https://www.sergiobonelli.it/prodotto/il-rifugio-sulla-montagna/",
       "fonte": "Bonelli"
     },
     {
       "tipo": "uscita",
       "editore": "Bonelli",
       "serie": "",
-      "titolo": "Il rifugio sulla montagna",
-      "data": "2026-12-22",
-      "cover": "https://www.sergiobonelli.it/wp-content/uploads/2026/12/18_Tex-Classic-256_cover.jpg",
-      "link": "https://www.sergiobonelli.it/prodotto/il-rifugio-sulla-montagna/",
+      "titolo": "Il giudizio di Dio",
+      "data": "2026-12-23",
+      "cover": "https://www.sergiobonelli.it/wp-content/uploads/2026/11/17_Ken-Parker-21_cover.jpg",
+      "link": "https://www.sergiobonelli.it/prodotto/il-giudizio-di-dio/",
       "fonte": "Bonelli"
     },
     {
@@ -211,6 +211,26 @@
       "cover": "https://www.sergiobonelli.it/wp-content/uploads/2026/11/12_Dylan-Dog-Oldboy-11_cover.jpg",
       "link": "https://www.sergiobonelli.it/prodotto/lopposto-e-il-suo-contrario/",
       "fonte": "Bonelli"
+    },
+    {
+      "tipo": "news",
+      "editore": "Fumettologica",
+      "serie": "",
+      "titolo": "Bonelli: i fumetti in uscita questa settimana (14-20 dicembre 2026)",
+      "data": "2026-12-14",
+      "cover": "https://fumettologica.it/wp-content/uploads/2026/12/lopposto-e-il-suo-contrario.webp",
+      "link": "https://fumettologica.it/2026/12/fumetti-bonelli-14-20-dicembre-2026/",
+      "fonte": "Fumettologica"
+    },
+    {
+      "tipo": "news",
+      "editore": "Sergio Bonelli Editore",
+      "serie": "",
+      "titolo": "Le Strisce di Tex 271",
+      "data": "2026-12-14",
+      "cover": "https://www.sergiobonelli.it/wp-content/uploads/2026/12/Tex-Strisce-271_serieXXXII_osages_17_cover.jpg",
+      "link": "https://www.sergiobonelli.it/le-strisce-di-tex-271/",
+      "fonte": "Sergio Bonelli Editore"
     },
     {
       "tipo": "uscita",
@@ -413,16 +433,6 @@
       "fonte": "Sergio Bonelli Editore"
     },
     {
-      "tipo": "news",
-      "editore": "Sergio Bonelli Editore",
-      "serie": "",
-      "titolo": "Arrivano gli Incubi di Stefano Nazzi",
-      "data": "2026-12-04",
-      "cover": "",
-      "link": "https://www.sergiobonelli.it/arrivano-gli-incubi-di-stefano-nazzi/",
-      "fonte": "Sergio Bonelli Editore"
-    },
-    {
       "tipo": "uscita",
       "editore": "Bonelli",
       "serie": "",
@@ -431,16 +441,6 @@
       "cover": "https://www.sergiobonelli.it/wp-content/uploads/2026/11/20_Dampyr-231_cover.jpg",
       "link": "https://www.sergiobonelli.it/prodotto/il-club-degli-hashishin/",
       "fonte": "Bonelli"
-    },
-    {
-      "tipo": "news",
-      "editore": "Sergio Bonelli Editore",
-      "serie": "",
-      "titolo": "Preview #134",
-      "data": "2026-12-03",
-      "cover": "",
-      "link": "https://www.sergiobonelli.it/preview-134/",
-      "fonte": "Sergio Bonelli Editore"
     },
     {
       "tipo": "uscita",
@@ -824,16 +824,6 @@
       "cover": "https://www.bugscomics.com/wp-content/uploads/2026/10/Insonne-I-delitti-di-una-bimba-mai-nata-Cover-variant.jpg",
       "link": "https://www.bugscomics.com/prodotto/linsonne-delitti-bambina-mai-nata-variant/",
       "fonte": "Bugs Comics"
-    },
-    {
-      "tipo": "uscita",
-      "editore": "Bonelli",
-      "serie": "Dylan Dog",
-      "titolo": "Memory Lane",
-      "data": "2026-10-15",
-      "cover": "https://www.sergiobonelli.it/wp-content/uploads/2026/09/12_Dylan-Dog-Oldboy-SS-10_cover.jpg",
-      "link": "https://www.sergiobonelli.it/prodotto/memory-lane/",
-      "fonte": "Bonelli"
     }
   ],
   "collezione": [
@@ -15714,7 +15704,7 @@
       "numero": null,
       "titolo": "Nato per uccidere",
       "data": "2002-09-18",
-      "cover": "",
+      "cover": "https://www.sergiobonelli.it/wp-content/uploads/2025/10/ec4cc8d4030bd8bc5f70bc379acc2791.jpg",
       "link": "https://www.sergiobonelli.it/prodotto/nato-per-uccidere-2/"
     },
     {
@@ -15726,7 +15716,7 @@
       "numero": null,
       "titolo": "Maledizione nera",
       "data": "2002-09-12",
-      "cover": "",
+      "cover": "https://www.sergiobonelli.it/wp-content/uploads/2025/10/de2e8c782b340fd468bc6e93bc392077.jpg",
       "link": "https://www.sergiobonelli.it/prodotto/maledizione-nera-3/"
     },
     {
@@ -15738,7 +15728,7 @@
       "numero": null,
       "titolo": "Macchie solari",
       "data": "2002-08-29",
-      "cover": "",
+      "cover": "https://www.sergiobonelli.it/wp-content/uploads/2025/10/ae7ca5098c888a9fbd5a906420acd6e4.jpg",
       "link": "https://www.sergiobonelli.it/prodotto/macchie-solari/"
     },
     {
@@ -15750,7 +15740,7 @@
       "numero": null,
       "titolo": "Scanner",
       "data": "2002-08-27",
-      "cover": "",
+      "cover": "https://www.sergiobonelli.it/wp-content/uploads/2025/10/437f4febb2eb1c75445c9c38e4e3acab.jpg",
       "link": "https://www.sergiobonelli.it/prodotto/scanner-4/"
     },
     {
@@ -15762,7 +15752,7 @@
       "numero": null,
       "titolo": "Il sonno della ragione",
       "data": "2002-08-21",
-      "cover": "",
+      "cover": "https://www.sergiobonelli.it/wp-content/uploads/2025/10/fe97d5edefbc6725f3dd3c3a64d71f99.jpg",
       "link": "https://www.sergiobonelli.it/prodotto/il-sonno-della-ragione-2/"
     },
     {
@@ -15774,7 +15764,7 @@
       "numero": null,
       "titolo": "Super Book n° 23",
       "data": "2002-08-17",
-      "cover": "",
+      "cover": "https://www.sergiobonelli.it/wp-content/uploads/2025/10/5d1dc157e8df6933221ac418a08da8a4.jpg",
       "link": "https://www.sergiobonelli.it/prodotto/super-book-n-23/"
     },
     {
@@ -15786,7 +15776,7 @@
       "numero": null,
       "titolo": "Il tagliagole",
       "data": "2002-08-13",
-      "cover": "",
+      "cover": "https://www.sergiobonelli.it/wp-content/uploads/2025/10/213f00db15182adf7c2cf6323abd7698.jpg",
       "link": "https://www.sergiobonelli.it/prodotto/il-tagliagole-3/"
     },
     {
@@ -15798,7 +15788,7 @@
       "numero": null,
       "titolo": "Sciarada",
       "data": "2002-07-27",
-      "cover": "",
+      "cover": "https://www.sergiobonelli.it/wp-content/uploads/2025/10/1679408023288.jpg",
       "link": "https://www.sergiobonelli.it/prodotto/sciarada/"
     },
     {
@@ -15810,7 +15800,7 @@
       "numero": null,
       "titolo": "L’urlo del giaguaro",
       "data": "2002-07-24",
-      "cover": "",
+      "cover": "https://www.sergiobonelli.it/wp-content/uploads/2025/10/258cab4bdf777cf28b281254a6ada220.jpg",
       "link": "https://www.sergiobonelli.it/prodotto/lurlo-del-giaguaro-4/"
     },
     {
@@ -15822,7 +15812,7 @@
       "numero": null,
       "titolo": "Il gigante",
       "data": "2002-07-17",
-      "cover": "",
+      "cover": "https://www.sergiobonelli.it/wp-content/uploads/2025/10/766d38ba324ed81a701c6e5975106e0e.jpg",
       "link": "https://www.sergiobonelli.it/prodotto/il-gigante-2/"
     },
     {
@@ -15834,7 +15824,7 @@
       "numero": null,
       "titolo": "Il lungo addio",
       "data": "2002-07-11",
-      "cover": "",
+      "cover": "https://www.sergiobonelli.it/wp-content/uploads/2025/10/7f41ebe84ed848aee6602ddcea559833.jpg",
       "link": "https://www.sergiobonelli.it/prodotto/il-lungo-addio-3/"
     },
     {
@@ -15846,7 +15836,7 @@
       "numero": null,
       "titolo": "Maxi Dylan Dog n°5",
       "data": "2002-06-28",
-      "cover": "",
+      "cover": "https://www.sergiobonelli.it/wp-content/uploads/2025/10/1ac9f092f03f8a6294b7d96bf1766d9a.jpg",
       "link": "https://www.sergiobonelli.it/prodotto/maxi-dylan-dog-n5/"
     },
     {
@@ -15858,7 +15848,7 @@
       "numero": null,
       "titolo": "Il segreto di Mordecai",
       "data": "2002-06-25",
-      "cover": "",
+      "cover": "https://www.sergiobonelli.it/wp-content/uploads/2025/10/147f05a02dba71265bdc09d5587b7e77.jpg",
       "link": "https://www.sergiobonelli.it/prodotto/il-segreto-di-mordecai/"
     },
     {
@@ -15870,7 +15860,7 @@
       "numero": null,
       "titolo": "Ananga!",
       "data": "2002-06-22",
-      "cover": "",
+      "cover": "https://www.sergiobonelli.it/wp-content/uploads/2025/10/7dfd73ff166b435ab5e33cfd47d5535d.jpg",
       "link": "https://www.sergiobonelli.it/prodotto/ananga-5/"
     },
     {
@@ -15882,7 +15872,7 @@
       "numero": null,
       "titolo": "La nuova stirpe",
       "data": "2002-06-15",
-      "cover": "",
+      "cover": "https://www.sergiobonelli.it/wp-content/uploads/2025/10/b41ced9ad2b59e27a75034ca694f6a66.jpg",
       "link": "https://www.sergiobonelli.it/prodotto/la-nuova-stirpe-2/"
     },
     {
@@ -15894,7 +15884,7 @@
       "numero": null,
       "titolo": "Armageddon!",
       "data": "2002-06-11",
-      "cover": "",
+      "cover": "https://www.sergiobonelli.it/wp-content/uploads/2025/10/c657524df494e48e99b4f567e92e54a2.jpg",
       "link": "https://www.sergiobonelli.it/prodotto/armageddon-3/"
     },
     {
@@ -15906,7 +15896,7 @@
       "numero": null,
       "titolo": "Il prezzo della morte",
       "data": "2002-05-29",
-      "cover": "",
+      "cover": "https://www.sergiobonelli.it/wp-content/uploads/2025/10/a967a29c5ba02b13fb211de67df1b6fc.jpg",
       "link": "https://www.sergiobonelli.it/prodotto/il-prezzo-della-morte/"
     },
     {
@@ -15918,7 +15908,7 @@
       "numero": null,
       "titolo": "L’uomo che vende il tempo",
       "data": "2002-05-25",
-      "cover": "",
+      "cover": "https://www.sergiobonelli.it/wp-content/uploads/2025/10/54a1dcb7f0066e2522eb065317a7d50a.jpg",
       "link": "https://www.sergiobonelli.it/prodotto/luomo-che-vende-il-tempo-4/"
     },
     {
@@ -15930,7 +15920,7 @@
       "numero": null,
       "titolo": "Il battito del tempo",
       "data": "2002-05-18",
-      "cover": "",
+      "cover": "https://www.sergiobonelli.it/wp-content/uploads/2025/10/36721ef3e893963eb7ac7d9d625f9e82.jpg",
       "link": "https://www.sergiobonelli.it/prodotto/il-battito-del-tempo-2/"
     },
     {
@@ -15942,7 +15932,7 @@
       "numero": null,
       "titolo": "Super Book n° 22",
       "data": "2002-05-14",
-      "cover": "",
+      "cover": "https://www.sergiobonelli.it/wp-content/uploads/2025/10/024ea13a295ab6f94193147372a62353.jpg",
       "link": "https://www.sergiobonelli.it/prodotto/super-book-n-22/"
     },
     {
@@ -15954,7 +15944,7 @@
       "numero": null,
       "titolo": "L’ultimo plenilunio",
       "data": "2002-05-11",
-      "cover": "",
+      "cover": "https://www.sergiobonelli.it/wp-content/uploads/2025/10/3067af9d0ec29bd47cf367a5e130ea64.jpg",
       "link": "https://www.sergiobonelli.it/prodotto/lultimo-plenilunio-3/"
     },
     {
@@ -15966,7 +15956,7 @@
       "numero": null,
       "titolo": "Il Labirinto di Bangor",
       "data": "2002-04-26",
-      "cover": "",
+      "cover": "https://www.sergiobonelli.it/wp-content/uploads/2025/10/c81ca6990659fce2d868df921d34db67.jpg",
       "link": "https://www.sergiobonelli.it/prodotto/il-labirinto-di-bangor/"
     },
     {
@@ -15978,7 +15968,7 @@
       "numero": null,
       "titolo": "Quando cadono le stelle",
       "data": "2002-04-23",
-      "cover": "",
+      "cover": "https://www.sergiobonelli.it/wp-content/uploads/2025/10/1a80f707e8a0855d1030a7d5be4c2a3a.jpg",
       "link": "https://www.sergiobonelli.it/prodotto/quando-cadono-le-stelle-4/"
     },
     {
@@ -15990,7 +15980,7 @@
       "numero": null,
       "titolo": "La strada verso il nulla",
       "data": "2002-04-17",
-      "cover": "",
+      "cover": "https://www.sergiobonelli.it/wp-content/uploads/2025/10/77736cf596aad79d1d013b686d79fbe0.jpg",
       "link": "https://www.sergiobonelli.it/prodotto/la-strada-verso-il-nulla-2/"
     },
     {
@@ -16002,7 +15992,7 @@
       "numero": null,
       "titolo": "I delitti della Mantide",
       "data": "2002-04-11",
-      "cover": "",
+      "cover": "https://www.sergiobonelli.it/wp-content/uploads/2025/10/3649cfd52942e050950d5e72f7a8fedb.jpg",
       "link": "https://www.sergiobonelli.it/prodotto/i-delitti-della-mantide-3/"
     },
     {
@@ -16014,7 +16004,7 @@
       "numero": null,
       "titolo": "Amori perduti",
       "data": "2002-03-27",
-      "cover": "",
+      "cover": "https://www.sergiobonelli.it/wp-content/uploads/2025/10/978713d6cff80848546263c6242c8bc9.jpg",
       "link": "https://www.sergiobonelli.it/prodotto/amori-perduti/"
     },
     {
@@ -16026,7 +16016,7 @@
       "numero": null,
       "titolo": "Il negromante",
       "data": "2002-03-23",
-      "cover": "",
+      "cover": "https://www.sergiobonelli.it/wp-content/uploads/2025/10/57c96a0254c857a9fcbfdd084a8d51ed.jpg",
       "link": "https://www.sergiobonelli.it/prodotto/il-negromante-4/"
     },
     {
@@ -16038,7 +16028,7 @@
       "numero": null,
       "titolo": "Almanacco della Paura 2002",
       "data": "2002-03-22",
-      "cover": "",
+      "cover": "https://www.sergiobonelli.it/wp-content/uploads/2025/10/c1eca5a16bec36403fabab022d91e558.jpg",
       "link": "https://www.sergiobonelli.it/prodotto/almanacco-della-paura-2002/"
     },
     {
@@ -16050,7 +16040,7 @@
       "numero": null,
       "titolo": "Morte a domicilio",
       "data": "2002-03-16",
-      "cover": "",
+      "cover": "https://www.sergiobonelli.it/wp-content/uploads/2025/10/2a2616608435ba66c31fab9220bb326b.jpg",
       "link": "https://www.sergiobonelli.it/prodotto/morte-a-domicilio-2/"
     },
     {
@@ -16062,7 +16052,7 @@
       "numero": null,
       "titolo": "Il bosco degli assassini",
       "data": "2002-03-12",
-      "cover": "",
+      "cover": "https://www.sergiobonelli.it/wp-content/uploads/2025/10/a4a5b25d0c822738c2fe70edc7323ee0.jpg",
       "link": "https://www.sergiobonelli.it/prodotto/il-bosco-degli-assassini-3/"
     },
     {
@@ -16074,7 +16064,7 @@
       "numero": null,
       "titolo": "L’Uomo Nero",
       "data": "2002-02-26",
-      "cover": "",
+      "cover": "https://www.sergiobonelli.it/wp-content/uploads/2025/10/42c998f7a29728c9a8246744314ff90e.jpg",
       "link": "https://www.sergiobonelli.it/prodotto/luomo-nero/"
     },
     {
@@ -16086,7 +16076,7 @@
       "numero": null,
       "titolo": "Il ritorno di Killex",
       "data": "2002-02-22",
-      "cover": "",
+      "cover": "https://www.sergiobonelli.it/wp-content/uploads/2025/10/1568023131712.jpg",
       "link": "https://www.sergiobonelli.it/prodotto/il-ritorno-di-killex-4/"
     },
     {
@@ -16098,7 +16088,7 @@
       "numero": null,
       "titolo": "Il lago nel cielo",
       "data": "2002-02-15",
-      "cover": "",
+      "cover": "https://www.sergiobonelli.it/wp-content/uploads/2025/10/7153b8409971004cfef69f54d765be86.jpg",
       "link": "https://www.sergiobonelli.it/prodotto/il-lago-nel-cielo-2/"
     },
     {
@@ -16110,7 +16100,7 @@
       "numero": null,
       "titolo": "Super Book n° 21",
       "data": "2002-02-14",
-      "cover": "",
+      "cover": "https://www.sergiobonelli.it/wp-content/uploads/2025/10/d22ce584ab165af618fbce9cdd31afa8.jpg",
       "link": "https://www.sergiobonelli.it/prodotto/super-book-n-21/"
     },
     {
@@ -16122,7 +16112,7 @@
       "numero": null,
       "titolo": "Caccia alle streghe",
       "data": "2002-02-09",
-      "cover": "",
+      "cover": "https://www.sergiobonelli.it/wp-content/uploads/2025/10/1747735845966.jpg",
       "link": "https://www.sergiobonelli.it/prodotto/caccia-alle-streghe-3/"
     },
     {
@@ -16134,7 +16124,7 @@
       "numero": null,
       "titolo": "Phobia",
       "data": "2002-01-29",
-      "cover": "",
+      "cover": "https://www.sergiobonelli.it/wp-content/uploads/2025/10/68503aaf0364e49a9c3224265a014323.jpg",
       "link": "https://www.sergiobonelli.it/prodotto/phobia/"
     },
     {
@@ -16146,7 +16136,7 @@
       "numero": null,
       "titolo": "Il richiamo della foresta",
       "data": "2002-01-22",
-      "cover": "",
+      "cover": "https://www.sergiobonelli.it/wp-content/uploads/2025/10/7525b99521866c36057d743137c986e2.jpg",
       "link": "https://www.sergiobonelli.it/prodotto/il-richiamo-della-foresta-4/"
     },
     {
@@ -16158,7 +16148,7 @@
       "numero": null,
       "titolo": "Il bacio della vipera",
       "data": "2002-01-16",
-      "cover": "",
+      "cover": "https://www.sergiobonelli.it/wp-content/uploads/2025/10/66ce51e89d6ecaf7fec7bc48f1c3c703.jpg",
       "link": "https://www.sergiobonelli.it/prodotto/il-bacio-della-vipera-2/"
     },
     {
@@ -16170,7 +16160,7 @@
       "numero": null,
       "titolo": "Lo spettro nel buio",
       "data": "2002-01-10",
-      "cover": "",
+      "cover": "https://www.sergiobonelli.it/wp-content/uploads/2025/10/a12a349f9f42e4f8504d86f4e6a305a6.jpg",
       "link": "https://www.sergiobonelli.it/prodotto/lo-spettro-nel-buio-3/"
     },
     {
@@ -16182,7 +16172,7 @@
       "numero": null,
       "titolo": "I misteri di Venezia",
       "data": "2002-01-03",
-      "cover": "",
+      "cover": "https://www.sergiobonelli.it/wp-content/uploads/2025/10/05acad937f0d71a25eccd3d90c7495ff.jpg",
       "link": "https://www.sergiobonelli.it/prodotto/i-misteri-di-venezia/"
     },
     {
