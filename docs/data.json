@@ -1,6 +1,6 @@
 {
-  "aggiornato": "2026-12-16T01:58:20.805961+00:00",
-  "conteggio": 81,
+  "aggiornato": "2026-12-16T16:46:40.082929+00:00",
+  "conteggio": 83,
   "elementi": [
     {
       "tipo": "uscita",
@@ -201,6 +201,26 @@
       "cover": "https://www.sergiobonelli.it/wp-content/uploads/2026/11/13_Tex-Collezione-Book-21_cover.jpg",
       "link": "https://www.sergiobonelli.it/prodotto/alba-di-sangue-5/",
       "fonte": "Bonelli"
+    },
+    {
+      "tipo": "news",
+      "editore": "Sergio Bonelli Editore",
+      "serie": "",
+      "titolo": "Le Strisce di Zagor 95",
+      "data": "2026-12-16",
+      "cover": "https://www.sergiobonelli.it/wp-content/uploads/2026/12/Le-Strisce-di-Zagor_Lampo04_45.jpg",
+      "link": "https://www.sergiobonelli.it/le-strisce-di-zagor-95/",
+      "fonte": "Sergio Bonelli Editore"
+    },
+    {
+      "tipo": "news",
+      "editore": "Sergio Bonelli Editore",
+      "serie": "Dylan Dog",
+      "titolo": "Il Consiglio regionale premia Dylan Dog",
+      "data": "2026-12-16",
+      "cover": "https://www.sergiobonelli.it/wp-content/uploads/2026/12/Foto-Regione-Lombardia.jpg",
+      "link": "https://www.sergiobonelli.it/il-consiglio-regionale-premia-dylan-dog/",
+      "fonte": "Sergio Bonelli Editore"
     },
     {
       "tipo": "uscita",
