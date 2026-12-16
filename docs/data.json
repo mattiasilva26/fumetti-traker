@@ -1,6 +1,6 @@
 {
-  "aggiornato": "2026-12-15T00:34:05.132891+00:00",
-  "conteggio": 82,
+  "aggiornato": "2026-12-16T01:58:20.805961+00:00",
+  "conteggio": 81,
   "elementi": [
     {
       "tipo": "uscita",
@@ -214,13 +214,13 @@
     },
     {
       "tipo": "news",
-      "editore": "Fumettologica",
+      "editore": "Sergio Bonelli Editore",
       "serie": "",
-      "titolo": "Bonelli: i fumetti in uscita questa settimana (14-20 dicembre 2026)",
-      "data": "2026-12-14",
-      "cover": "https://fumettologica.it/wp-content/uploads/2026/12/lopposto-e-il-suo-contrario.webp",
-      "link": "https://fumettologica.it/2026/12/fumetti-bonelli-14-20-dicembre-2026/",
-      "fonte": "Fumettologica"
+      "titolo": "Operazione Regalo Sospeso 2026",
+      "data": "2026-12-15",
+      "cover": "https://www.sergiobonelli.it/wp-content/uploads/2026/12/Regalo-Sospeso-Milano-300x225.jpg",
+      "link": "https://www.sergiobonelli.it/operazione-regalo-sospeso-2026/",
+      "fonte": "Sergio Bonelli Editore"
     },
     {
       "tipo": "news",
@@ -421,16 +421,6 @@
       "cover": "https://www.sergiobonelli.it/wp-content/uploads/2026/11/dd_oscurasignora0.jpg",
       "link": "https://www.sergiobonelli.it/prodotto/dylan-dog-oscura-signora/",
       "fonte": "Bonelli"
-    },
-    {
-      "tipo": "news",
-      "editore": "Sergio Bonelli Editore",
-      "serie": "Dylan Dog",
-      "titolo": "Il Dylan Dog del quarantennale in mostra a Torino",
-      "data": "2026-12-04",
-      "cover": "",
-      "link": "https://www.sergiobonelli.it/il-dylan-dog-del-quarantennale-in-mostra-a-torino/",
-      "fonte": "Sergio Bonelli Editore"
     },
     {
       "tipo": "uscita",
