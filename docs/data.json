@@ -1,6 +1,6 @@
 {
-  "aggiornato": "2026-12-17T04:42:37.977009+00:00",
-  "conteggio": 83,
+  "aggiornato": "2026-12-17T12:26:09.393896+00:00",
+  "conteggio": 82,
   "elementi": [
     {
       "tipo": "uscita",
@@ -193,6 +193,26 @@
       "fonte": "Bonelli"
     },
     {
+      "tipo": "news",
+      "editore": "Sergio Bonelli Editore",
+      "serie": "",
+      "titolo": "Bonelliani ad Asti",
+      "data": "2026-12-17",
+      "cover": "",
+      "link": "https://www.sergiobonelli.it/bonelliani-ad-asti/",
+      "fonte": "Sergio Bonelli Editore"
+    },
+    {
+      "tipo": "news",
+      "editore": "Sergio Bonelli Editore",
+      "serie": "Dylan Dog",
+      "titolo": "Dylan Dog 40 anni di paura 14",
+      "data": "2026-12-17",
+      "cover": "",
+      "link": "https://www.sergiobonelli.it/dylan-dog-40-anni-di-paura-14/",
+      "fonte": "Sergio Bonelli Editore"
+    },
+    {
       "tipo": "uscita",
       "editore": "Bonelli",
       "serie": "",
@@ -313,16 +333,6 @@
       "fonte": "Bonelli"
     },
     {
-      "tipo": "news",
-      "editore": "Sergio Bonelli Editore",
-      "serie": "Dylan Dog",
-      "titolo": "Dylan Dog 40 Anni di Paura 13",
-      "data": "2026-12-10",
-      "cover": "",
-      "link": "https://www.sergiobonelli.it/dylan-dog-40-anni-di-paura-13/",
-      "fonte": "Sergio Bonelli Editore"
-    },
-    {
       "tipo": "uscita",
       "editore": "Bonelli",
       "serie": "",
@@ -331,16 +341,6 @@
       "cover": "https://www.sergiobonelli.it/wp-content/uploads/2026/11/08_Dragonero-163_cover.jpg",
       "link": "https://www.sergiobonelli.it/prodotto/racconti-oscuri/",
       "fonte": "Bonelli"
-    },
-    {
-      "tipo": "news",
-      "editore": "Sergio Bonelli Editore",
-      "serie": "",
-      "titolo": "Le Strisce di Zagor 94",
-      "data": "2026-12-09",
-      "cover": "https://www.sergiobonelli.it/wp-content/uploads/2026/12/Le-Strisce-di-Zagor_Lampo04_43.jpg",
-      "link": "https://www.sergiobonelli.it/le-strisce-di-zagor-94/",
-      "fonte": "Sergio Bonelli Editore"
     },
     {
       "tipo": "uscita",
@@ -371,16 +371,6 @@
       "cover": "https://www.bugscomics.com/wp-content/uploads/2026/12/finnegan-pack-1.jpg",
       "link": "https://www.bugscomics.com/prodotto/finnegan-pack/",
       "fonte": "Bugs Comics"
-    },
-    {
-      "tipo": "news",
-      "editore": "Sergio Bonelli Editore",
-      "serie": "",
-      "titolo": "Le Strisce di Tex 270",
-      "data": "2026-12-07",
-      "cover": "https://www.sergiobonelli.it/wp-content/uploads/2026/12/Tex-Strisce-270_serieXXXII_osages_12_cover.jpg",
-      "link": "https://www.sergiobonelli.it/le-strisce-di-tex-270/",
-      "fonte": "Sergio Bonelli Editore"
     },
     {
       "tipo": "uscita",
