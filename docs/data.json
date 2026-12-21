@@ -1,6 +1,6 @@
 {
-  "aggiornato": "2026-12-21T03:59:52.050062+00:00",
-  "conteggio": 82,
+  "aggiornato": "2026-12-21T14:17:40.519264+00:00",
+  "conteggio": 83,
   "elementi": [
     {
       "tipo": "uscita",
@@ -163,6 +163,26 @@
       "fonte": "Bonelli"
     },
     {
+      "tipo": "news",
+      "editore": "Fumettologica",
+      "serie": "",
+      "titolo": "Bonelli: i fumetti in uscita questa settimana (21-27 dicembre 2026)",
+      "data": "2026-12-21",
+      "cover": "https://fumettologica.it/wp-content/uploads/2026/12/tumak-linesorabile.webp",
+      "link": "https://fumettologica.it/2026/12/bonelli-fumetti-settimana-21-12-2026/",
+      "fonte": "Fumettologica"
+    },
+    {
+      "tipo": "news",
+      "editore": "Sergio Bonelli Editore",
+      "serie": "",
+      "titolo": "Le Strisce di Tex 272",
+      "data": "2026-12-21",
+      "cover": "https://www.sergiobonelli.it/wp-content/uploads/2026/12/Tex-Strisce-272_serieXXXII_osages_18_cover.jpg",
+      "link": "https://www.sergiobonelli.it/le-strisce-di-tex-272/",
+      "fonte": "Sergio Bonelli Editore"
+    },
+    {
       "tipo": "uscita",
       "editore": "Bonelli",
       "serie": "",
@@ -300,16 +320,6 @@
       "data": "2026-12-15",
       "cover": "https://www.sergiobonelli.it/wp-content/uploads/2026/12/Regalo-Sospeso-Milano-300x225.jpg",
       "link": "https://www.sergiobonelli.it/operazione-regalo-sospeso-2026/",
-      "fonte": "Sergio Bonelli Editore"
-    },
-    {
-      "tipo": "news",
-      "editore": "Sergio Bonelli Editore",
-      "serie": "",
-      "titolo": "Le Strisce di Tex 271",
-      "data": "2026-12-14",
-      "cover": "https://www.sergiobonelli.it/wp-content/uploads/2026/12/Tex-Strisce-271_serieXXXII_osages_17_cover.jpg",
-      "link": "https://www.sergiobonelli.it/le-strisce-di-tex-271/",
       "fonte": "Sergio Bonelli Editore"
     },
     {
