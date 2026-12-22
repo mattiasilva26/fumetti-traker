@@ -1,6 +1,6 @@
 {
-  "aggiornato": "2026-12-22T13:33:44.936316+00:00",
-  "conteggio": 83,
+  "aggiornato": "2026-12-22T22:48:32.795971+00:00",
+  "conteggio": 82,
   "elementi": [
     {
       "tipo": "uscita",
@@ -60,6 +60,16 @@
       "data": "2027-01-09",
       "cover": "https://www.sergiobonelli.it/wp-content/uploads/2026/12/08_Dragonero-164_cover.jpg",
       "link": "https://www.sergiobonelli.it/prodotto/le-rovine-del-nord/",
+      "fonte": "Bonelli"
+    },
+    {
+      "tipo": "uscita",
+      "editore": "Bonelli",
+      "serie": "",
+      "titolo": "Marshals!",
+      "data": "2027-01-07",
+      "cover": "https://www.sergiobonelli.it/wp-content/uploads/2026/12/05_Tex-795_cover.jpg",
+      "link": "https://www.sergiobonelli.it/prodotto/marshals/",
       "fonte": "Bonelli"
     },
     {
@@ -311,16 +321,6 @@
       "cover": "https://www.sergiobonelli.it/wp-content/uploads/2026/11/12_Dylan-Dog-Oldboy-11_cover.jpg",
       "link": "https://www.sergiobonelli.it/prodotto/lopposto-e-il-suo-contrario/",
       "fonte": "Bonelli"
-    },
-    {
-      "tipo": "news",
-      "editore": "Sergio Bonelli Editore",
-      "serie": "",
-      "titolo": "Operazione Regalo Sospeso 2026",
-      "data": "2026-12-15",
-      "cover": "https://www.sergiobonelli.it/wp-content/uploads/2026/12/Regalo-Sospeso-Milano-300x225.jpg",
-      "link": "https://www.sergiobonelli.it/operazione-regalo-sospeso-2026/",
-      "fonte": "Sergio Bonelli Editore"
     },
     {
       "tipo": "uscita",
@@ -630,16 +630,6 @@
       "data": "2026-11-20",
       "cover": "https://www.sergiobonelli.it/wp-content/uploads/2026/10/storiadinessuno0-1.jpg",
       "link": "https://www.sergiobonelli.it/prodotto/dylan-dog-storia-di-nessuno/",
-      "fonte": "Bonelli"
-    },
-    {
-      "tipo": "uscita",
-      "editore": "Bonelli",
-      "serie": "",
-      "titolo": "Congiura a New Orleans",
-      "data": "2026-11-19",
-      "cover": "https://www.sergiobonelli.it/wp-content/uploads/2026/11/16_Tex-Willer-97_cover.jpg",
-      "link": "https://www.sergiobonelli.it/prodotto/congiura-a-new-orleans/",
       "fonte": "Bonelli"
     },
     {
