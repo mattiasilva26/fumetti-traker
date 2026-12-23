@@ -1,7 +1,27 @@
 {
-  "aggiornato": "2026-12-23T13:10:13.050012+00:00",
+  "aggiornato": "2026-12-23T22:38:29.917859+00:00",
   "conteggio": 82,
   "elementi": [
+    {
+      "tipo": "uscita",
+      "editore": "Bonelli",
+      "serie": "",
+      "titolo": "Il giorno in cui bruciò Chattanooga",
+      "data": "2027-01-23",
+      "cover": "https://www.sergiobonelli.it/wp-content/uploads/2026/12/15_Ken-Parker-22_cover.jpg",
+      "link": "https://www.sergiobonelli.it/prodotto/il-giorno-in-cui-brucio-chattanooga/",
+      "fonte": "Bonelli"
+    },
+    {
+      "tipo": "uscita",
+      "editore": "Bonelli",
+      "serie": "",
+      "titolo": "Anasazi",
+      "data": "2027-01-21",
+      "cover": "https://www.sergiobonelli.it/wp-content/uploads/2026/12/Tex-Nuova-Ristampa_cover.jpg",
+      "link": "https://www.sergiobonelli.it/prodotto/anasazi-4/",
+      "fonte": "Bonelli"
+    },
     {
       "tipo": "uscita",
       "editore": "Bonelli",
@@ -585,16 +605,6 @@
     {
       "tipo": "uscita",
       "editore": "Bonelli",
-      "serie": "",
-      "titolo": "Storia d’armi e d’imbrogli",
-      "data": "2026-11-24",
-      "cover": "https://www.sergiobonelli.it/wp-content/uploads/2026/11/19_Ken-Parker-20_cover.jpg",
-      "link": "https://www.sergiobonelli.it/prodotto/storia-darmi-e-dimbrogli/",
-      "fonte": "Bonelli"
-    },
-    {
-      "tipo": "uscita",
-      "editore": "Bonelli",
       "serie": "Dylan Dog",
       "titolo": "Cartella filatelica Dylan Dog 40 – A4",
       "data": "2026-11-23",
@@ -610,16 +620,6 @@
       "data": "2026-11-21",
       "cover": "https://www.sergiobonelli.it/wp-content/uploads/2026/11/Tex-Nuova-Ristampa-535_cover.jpg",
       "link": "https://www.sergiobonelli.it/prodotto/colpo-su-colpo-7/",
-      "fonte": "Bonelli"
-    },
-    {
-      "tipo": "uscita",
-      "editore": "Bonelli",
-      "serie": "",
-      "titolo": "Agguato sul Colle dei Gufi",
-      "data": "2026-11-21",
-      "cover": "https://www.sergiobonelli.it/wp-content/uploads/2026/11/18_Zagor-23_cover.jpg",
-      "link": "https://www.sergiobonelli.it/prodotto/agguato-sul-colle-dei-gufi/",
       "fonte": "Bonelli"
     },
     {
