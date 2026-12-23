@@ -1,7 +1,17 @@
 {
-  "aggiornato": "2026-12-23T04:49:43.765995+00:00",
+  "aggiornato": "2026-12-23T13:10:13.050012+00:00",
   "conteggio": 82,
   "elementi": [
+    {
+      "tipo": "uscita",
+      "editore": "Bonelli",
+      "serie": "",
+      "titolo": "Spie contro il sud",
+      "data": "2027-01-20",
+      "cover": "https://www.sergiobonelli.it/wp-content/uploads/2026/12/13_Tex-Willer-99_cover.jpg",
+      "link": "https://www.sergiobonelli.it/prodotto/spie-contro-il-sud/",
+      "fonte": "Bonelli"
+    },
     {
       "tipo": "uscita",
       "editore": "Bonelli",
@@ -163,6 +173,26 @@
       "fonte": "Bonelli"
     },
     {
+      "tipo": "news",
+      "editore": "Sergio Bonelli Editore",
+      "serie": "",
+      "titolo": "Le Strisce di Zagor 96",
+      "data": "2026-12-23",
+      "cover": "https://www.sergiobonelli.it/wp-content/uploads/2026/12/Le-Strisce-di-Zagor_Lampo04_47.jpg",
+      "link": "https://www.sergiobonelli.it/le-strisce-di-zagor-96/",
+      "fonte": "Sergio Bonelli Editore"
+    },
+    {
+      "tipo": "news",
+      "editore": "Sergio Bonelli Editore",
+      "serie": "",
+      "titolo": "Stefano Nazzi parla di Incubi",
+      "data": "2026-12-23",
+      "cover": "https://www.sergiobonelli.it/wp-content/uploads/2025/11/linea-300x4.jpg",
+      "link": "https://www.sergiobonelli.it/stefano-nazzi-parla-di-incubi/",
+      "fonte": "Sergio Bonelli Editore"
+    },
+    {
       "tipo": "uscita",
       "editore": "Bonelli",
       "serie": "",
@@ -291,26 +321,6 @@
       "cover": "https://www.sergiobonelli.it/wp-content/uploads/2026/11/13_Tex-Collezione-Book-21_cover.jpg",
       "link": "https://www.sergiobonelli.it/prodotto/alba-di-sangue-5/",
       "fonte": "Bonelli"
-    },
-    {
-      "tipo": "news",
-      "editore": "Sergio Bonelli Editore",
-      "serie": "",
-      "titolo": "Le Strisce di Zagor 95",
-      "data": "2026-12-16",
-      "cover": "https://www.sergiobonelli.it/wp-content/uploads/2026/12/Le-Strisce-di-Zagor_Lampo04_45.jpg",
-      "link": "https://www.sergiobonelli.it/le-strisce-di-zagor-95/",
-      "fonte": "Sergio Bonelli Editore"
-    },
-    {
-      "tipo": "news",
-      "editore": "Sergio Bonelli Editore",
-      "serie": "Dylan Dog",
-      "titolo": "Il Consiglio regionale premia Dylan Dog",
-      "data": "2026-12-16",
-      "cover": "https://www.sergiobonelli.it/wp-content/uploads/2026/12/Foto-Regione-Lombardia.jpg",
-      "link": "https://www.sergiobonelli.it/il-consiglio-regionale-premia-dylan-dog/",
-      "fonte": "Sergio Bonelli Editore"
     },
     {
       "tipo": "uscita",
@@ -610,16 +620,6 @@
       "data": "2026-11-21",
       "cover": "https://www.sergiobonelli.it/wp-content/uploads/2026/11/18_Zagor-23_cover.jpg",
       "link": "https://www.sergiobonelli.it/prodotto/agguato-sul-colle-dei-gufi/",
-      "fonte": "Bonelli"
-    },
-    {
-      "tipo": "uscita",
-      "editore": "Bonelli",
-      "serie": "",
-      "titolo": "La grande rapina",
-      "data": "2026-11-20",
-      "cover": "https://www.sergiobonelli.it/wp-content/uploads/2026/11/17_Supertex-Speciale-06_cover.jpg",
-      "link": "https://www.sergiobonelli.it/prodotto/la-grande-rapina-5/",
       "fonte": "Bonelli"
     },
     {
