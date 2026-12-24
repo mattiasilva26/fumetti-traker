@@ -1,6 +1,6 @@
 {
-  "aggiornato": "2026-12-24T04:55:28.750245+00:00",
-  "conteggio": 82,
+  "aggiornato": "2026-12-24T13:18:08.790701+00:00",
+  "conteggio": 83,
   "elementi": [
     {
       "tipo": "uscita",
@@ -183,6 +183,26 @@
       "fonte": "Bonelli"
     },
     {
+      "tipo": "news",
+      "editore": "Sergio Bonelli Editore",
+      "serie": "Dylan Dog",
+      "titolo": "Dylan Dog 40 anni di paura 15",
+      "data": "2026-12-24",
+      "cover": "",
+      "link": "https://www.sergiobonelli.it/dylan-dog-40-anni-di-paura-15/",
+      "fonte": "Sergio Bonelli Editore"
+    },
+    {
+      "tipo": "news",
+      "editore": "Sergio Bonelli Editore",
+      "serie": "",
+      "titolo": "Tanti auguri da Sergio Bonelli Editore!",
+      "data": "2026-12-24",
+      "cover": "https://www.youtube.com/embed/iHpD65vH_Dg",
+      "link": "https://www.sergiobonelli.it/tanti-auguri-da-sergio-bonelli-editore/",
+      "fonte": "Sergio Bonelli Editore"
+    },
+    {
       "tipo": "uscita",
       "editore": "Bonelli",
       "serie": "",
@@ -320,16 +340,6 @@
       "data": "2026-12-17",
       "cover": "",
       "link": "https://www.sergiobonelli.it/bonelliani-ad-asti/",
-      "fonte": "Sergio Bonelli Editore"
-    },
-    {
-      "tipo": "news",
-      "editore": "Sergio Bonelli Editore",
-      "serie": "Dylan Dog",
-      "titolo": "Dylan Dog 40 anni di paura 14",
-      "data": "2026-12-17",
-      "cover": "",
-      "link": "https://www.sergiobonelli.it/dylan-dog-40-anni-di-paura-14/",
       "fonte": "Sergio Bonelli Editore"
     },
     {
