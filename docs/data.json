@@ -1,7 +1,17 @@
 {
-  "aggiornato": "2026-12-29T01:33:57.067403+00:00",
-  "conteggio": 85,
+  "aggiornato": "2026-12-29T14:36:56.448266+00:00",
+  "conteggio": 84,
   "elementi": [
+    {
+      "tipo": "uscita",
+      "editore": "Bonelli",
+      "serie": "",
+      "titolo": "Gli scorridori di Mackenzie",
+      "data": "2027-01-29",
+      "cover": "https://www.sergiobonelli.it/wp-content/uploads/2026/12/Tutto-Tex-670_cover.jpg",
+      "link": "https://www.sergiobonelli.it/prodotto/gli-scorridori-di-mackenzie-2/",
+      "fonte": "Bonelli"
+    },
     {
       "tipo": "uscita",
       "editore": "Bonelli",
@@ -363,16 +373,6 @@
       "fonte": "Bonelli"
     },
     {
-      "tipo": "news",
-      "editore": "Sergio Bonelli Editore",
-      "serie": "",
-      "titolo": "Dopo Jack lo Squartatore",
-      "data": "2026-12-18",
-      "cover": "",
-      "link": "https://www.sergiobonelli.it/dopo-jack-lo-squartatore/",
-      "fonte": "Sergio Bonelli Editore"
-    },
-    {
       "tipo": "uscita",
       "editore": "Bonelli",
       "serie": "",
@@ -630,16 +630,6 @@
       "data": "2026-11-27",
       "cover": "https://www.sergiobonelli.it/wp-content/uploads/2026/11/22_Tex-Classic-254_cover.jpg",
       "link": "https://www.sergiobonelli.it/prodotto/il-villaggio-dei-seminoles/",
-      "fonte": "Bonelli"
-    },
-    {
-      "tipo": "uscita",
-      "editore": "Bonelli",
-      "serie": "",
-      "titolo": "Sotto copertura",
-      "data": "2026-11-26",
-      "cover": "https://www.sergiobonelli.it/wp-content/uploads/2026/11/21_Tex-Color-30_cover.jpg",
-      "link": "https://www.sergiobonelli.it/prodotto/sotto-copertura-2/",
       "fonte": "Bonelli"
     },
     {
