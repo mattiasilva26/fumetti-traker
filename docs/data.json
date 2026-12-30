@@ -1,7 +1,17 @@
 {
-  "aggiornato": "2026-12-30T04:58:45.203282+00:00",
-  "conteggio": 84,
+  "aggiornato": "2026-12-30T13:44:56.641809+00:00",
+  "conteggio": 83,
   "elementi": [
+    {
+      "tipo": "uscita",
+      "editore": "Bonelli",
+      "serie": "Dylan Dog",
+      "titolo": "Mosaico criminale",
+      "data": "2027-01-30",
+      "cover": "https://www.sergiobonelli.it/wp-content/uploads/2026/12/17_Dylan-Dog-485_cover.jpg",
+      "link": "https://www.sergiobonelli.it/prodotto/mosaico-criminale-2/",
+      "fonte": "Bonelli"
+    },
     {
       "tipo": "uscita",
       "editore": "Bonelli",
@@ -213,6 +223,16 @@
       "fonte": "Bugs Comics"
     },
     {
+      "tipo": "news",
+      "editore": "Sergio Bonelli Editore",
+      "serie": "",
+      "titolo": "Le Strisce di Zagor 97",
+      "data": "2026-12-30",
+      "cover": "https://www.sergiobonelli.it/wp-content/uploads/2026/12/Le-Strisce-di-Zagor_Lampo04_49.jpg",
+      "link": "https://www.sergiobonelli.it/le-strisce-di-zagor-97/",
+      "fonte": "Sergio Bonelli Editore"
+    },
+    {
       "tipo": "uscita",
       "editore": "Bonelli",
       "serie": "",
@@ -221,16 +241,6 @@
       "cover": "https://www.sergiobonelli.it/wp-content/uploads/2026/12/Tutto-Tex-669_cover.jpg",
       "link": "https://www.sergiobonelli.it/prodotto/il-colonnello-mano-cattiva-2/",
       "fonte": "Bonelli"
-    },
-    {
-      "tipo": "news",
-      "editore": "Fumettologica",
-      "serie": "",
-      "titolo": "Bonelli: i fumetti in uscita questa settimana (28 dicembre 2026 – 3 gennaio 2027)",
-      "data": "2026-12-28",
-      "cover": "https://fumettologica.it/wp-content/uploads/2026/12/il-colonnello-mano-cattiva.webp",
-      "link": "https://fumettologica.it/2026/12/fumetti-bonelli-28-dicembre-2026-3-gennaio-2027/",
-      "fonte": "Fumettologica"
     },
     {
       "tipo": "news",
@@ -330,16 +340,6 @@
       "data": "2026-12-22",
       "cover": "https://www.youtube.com/embed/S-LKdsCi3T4",
       "link": "https://www.sergiobonelli.it/gli-auguri-di-pagliarani-e-gmor/",
-      "fonte": "Sergio Bonelli Editore"
-    },
-    {
-      "tipo": "news",
-      "editore": "Sergio Bonelli Editore",
-      "serie": "",
-      "titolo": "Le Strisce di Tex 272",
-      "data": "2026-12-21",
-      "cover": "https://www.sergiobonelli.it/wp-content/uploads/2026/12/Tex-Strisce-272_serieXXXII_osages_18_cover.jpg",
-      "link": "https://www.sergiobonelli.it/le-strisce-di-tex-272/",
       "fonte": "Sergio Bonelli Editore"
     },
     {
@@ -675,16 +675,6 @@
     {
       "tipo": "uscita",
       "editore": "Bonelli",
-      "serie": "",
-      "titolo": "Colpo su Colpo",
-      "data": "2026-11-21",
-      "cover": "https://www.sergiobonelli.it/wp-content/uploads/2026/11/Tex-Nuova-Ristampa-535_cover.jpg",
-      "link": "https://www.sergiobonelli.it/prodotto/colpo-su-colpo-7/",
-      "fonte": "Bonelli"
-    },
-    {
-      "tipo": "uscita",
-      "editore": "Bonelli",
       "serie": "Dylan Dog",
       "titolo": "Dylan Dog. Storia di nessuno",
       "data": "2026-11-20",
@@ -847,6 +837,18 @@
     }
   ],
   "collezione": [
+    {
+      "id": "228300",
+      "tipo": "collezione",
+      "editore": "Bonelli",
+      "serie": "Dylan Dog",
+      "collana": "Altre edizioni",
+      "numero": null,
+      "titolo": "Mosaico criminale",
+      "data": "2027-01-30",
+      "cover": "https://www.sergiobonelli.it/wp-content/uploads/2026/12/17_Dylan-Dog-485_cover.jpg",
+      "link": "https://www.sergiobonelli.it/prodotto/mosaico-criminale-2/"
+    },
     {
       "id": "225667",
       "tipo": "collezione",
