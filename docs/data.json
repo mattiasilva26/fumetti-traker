@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-31T05:02:27.787273+00:00",
+  "aggiornato": "2026-12-31T13:57:43.059798+00:00",
   "conteggio": 82,
   "elementi": [
     {
@@ -193,6 +193,16 @@
       "fonte": "Bonelli"
     },
     {
+      "tipo": "news",
+      "editore": "Sergio Bonelli Editore",
+      "serie": "Dylan Dog",
+      "titolo": "Dylan Dog 40 anni di paura 16",
+      "data": "2026-12-31",
+      "cover": "",
+      "link": "https://www.sergiobonelli.it/dylan-dog-40-anni-di-paura-16/",
+      "fonte": "Sergio Bonelli Editore"
+    },
+    {
       "tipo": "uscita",
       "editore": "Bonelli",
       "serie": "Dylan Dog",
@@ -331,16 +341,6 @@
       "cover": "https://www.sergiobonelli.it/wp-content/uploads/2026/11/Tex-Nuova-Ristampa-536_cover.jpg",
       "link": "https://www.sergiobonelli.it/prodotto/tumak-linesorabile-4/",
       "fonte": "Bonelli"
-    },
-    {
-      "tipo": "news",
-      "editore": "Sergio Bonelli Editore",
-      "serie": "",
-      "titolo": "Gli auguri di Pagliarani e Gmor!",
-      "data": "2026-12-22",
-      "cover": "https://www.youtube.com/embed/S-LKdsCi3T4",
-      "link": "https://www.sergiobonelli.it/gli-auguri-di-pagliarani-e-gmor/",
-      "fonte": "Sergio Bonelli Editore"
     },
     {
       "tipo": "uscita",
