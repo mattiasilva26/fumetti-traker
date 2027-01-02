@@ -1,7 +1,27 @@
 {
-  "aggiornato": "2027-01-02T04:54:19.411518+00:00",
-  "conteggio": 82,
+  "aggiornato": "2027-01-02T13:04:55.051227+00:00",
+  "conteggio": 83,
   "elementi": [
+    {
+      "tipo": "uscita",
+      "editore": "Bonelli",
+      "serie": "",
+      "titolo": "I figli del Wendigo",
+      "data": "2027-02-02",
+      "cover": "https://www.sergiobonelli.it/wp-content/uploads/2026/12/02_Zagor-739-790_cover.jpg",
+      "link": "https://www.sergiobonelli.it/prodotto/i-figli-del-wendigo/",
+      "fonte": "Bonelli"
+    },
+    {
+      "tipo": "uscita",
+      "editore": "Bonelli",
+      "serie": "",
+      "titolo": "Tolleranza zero",
+      "data": "2027-02-02",
+      "cover": "https://www.sergiobonelli.it/wp-content/uploads/2026/12/01_Julia-341_cover.jpg",
+      "link": "https://www.sergiobonelli.it/prodotto/tolleranza-zero/",
+      "fonte": "Bonelli"
+    },
     {
       "tipo": "uscita",
       "editore": "Bonelli",
@@ -610,16 +630,6 @@
       "data": "2026-11-30",
       "cover": "https://www.sergiobonelli.it/wp-content/uploads/2026/11/DD-Storia-di-Nessuno-Limited-02.jpg",
       "link": "https://www.sergiobonelli.it/prodotto/dylan-dog-storia-di-nessuno-seconda-edizione-limitata-numerata/",
-      "fonte": "Bonelli"
-    },
-    {
-      "tipo": "uscita",
-      "editore": "Bonelli",
-      "serie": "",
-      "titolo": "I rangers di Lost Valley",
-      "data": "2026-11-28",
-      "cover": "https://www.sergiobonelli.it/wp-content/uploads/2026/11/Tutto-Tex-668_cover.jpg",
-      "link": "https://www.sergiobonelli.it/prodotto/i-rangers-di-lost-valley-2/",
       "fonte": "Bonelli"
     },
     {
